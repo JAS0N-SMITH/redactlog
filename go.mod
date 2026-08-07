@@ -5,7 +5,7 @@ go 1.25.9
 require (
 	github.com/felixge/httpsnoop v1.0.4
 	github.com/gin-gonic/gin v1.12.0
-	go.opentelemetry.io/otel v1.43.0
+	go.opentelemetry.io/otel v1.45.0
 	pgregory.net/rapid v1.3.0
 )
 
